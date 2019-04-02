@@ -1,3 +1,3 @@
-# About Me
+### About Me
 
 My name is Matthew Kincaid. I currently work for the State of Michigan as an ITSA. I graduate with an Associates in Computer Networking and Cybersecurity at the beginning of May 2019. However my career focus is development. I am mostly self taught and have experience/training with HTML, CSS, JavaScript, Angular, Python and a little bit of SQL. My hope of this repository and my webpage is to further my understanding of the topics I'm learning at work and to grow as a developer. 
