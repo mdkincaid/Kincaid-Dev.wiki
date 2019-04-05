@@ -16,14 +16,19 @@
 
 * Release 1 - Set Up
   * Get bare-bone functionality set up
+    * Very basic, reference the "best fucking websites"
     * HTML
     * CSS
+        * Integrate Flexbox
+  * Add JavaScript functionality  
+    * Ability to load text files as blog "posts"
+
 
 * Release 2 - Upgrade
   * Upgrade to angular
   * Add permissions
   * Add sandbox page for testing
-  * Add JavaScript functionality
+
 
 * Release 3 - Design
   * Create design aspects
